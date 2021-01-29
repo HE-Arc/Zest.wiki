@@ -1,6 +1,7 @@
 Colors scheme
 
 ![image](https://user-images.githubusercontent.com/6802086/106314008-69243200-6269-11eb-8b2f-929d0040accc.png)
+https://coolors.co/3f612d-9ca97b-f8f0c9-efd76c
 
 ![image](https://user-images.githubusercontent.com/6802086/106313956-56116200-6269-11eb-86fc-483db1a0f37a.png)
 
