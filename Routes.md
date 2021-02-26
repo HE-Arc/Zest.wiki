@@ -6,13 +6,13 @@
 |`zest/login`|login|
 |`zest/logout`|logout|
 |`zest/home`|home|
-|`zest/ressource_name`|show|
+|`zest/ressource/id`|show|
 |`zest/ressource/my`|user's ressources|
-|`zest/ressource/create`|create|
-|`zest/ressource_id/update`|update|
-|`zest/ressource_id/delete`|delete|
-|`zest/user/create`|new user|
-|`zest/user_id/update`|new user|
+|`zest/ressource/create`|create ressource|
+|`zest/ressource/id/update`|update ressource|
+|`zest/ressource/id/delete`|delete ressource|
+|`zest/user/create`|create user|
+|`zest/user/id/update`|update user|
 
 
 ## Details
