@@ -25,7 +25,7 @@ Logout route, sends to the home page
 ### `zest/home`
 Home page
 
-### `zest/ressource_name`
+### `zest/ressource/id`
 Shows a ressource and the corresponding shared calendar
 
 ### `zest/ressource/my`
@@ -34,13 +34,16 @@ Shows the ressources created by the current user (authentified user only)
 ### `zest/ressource/create`
 Create a new ressource (authentified user only)
 
-### `zest/ressource_id/update`
+### `zest/ressource/id/update`
 Update an exsiting ressource, same view as `zest/create` (ressource owner only)
+
+### `zest/ressource/id/delete`
+Delete an existing ressource (ressource owner only)
 
 ### `zest/user/create`
 Route for account creating.
 
-### `zest/user_id/update`
+### `zest/user/id/update`
 Route for updating user profile (authentified user only)
 
 
