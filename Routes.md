@@ -11,21 +11,21 @@
 |`zest/update`|update|
 |`zest/delete`|delete|
 
-
-## `zest/login`
+## Details
+### `zest/login`
 Login route, sends to the login page
 
-## `zest/logout`
+### `zest/logout`
 Logout route, sends to the home page
 
-## `zest/home`
+### `zest/home`
 Home page
 
-## `zest/create`
+### `zest/create`
 Create a new ressource 
 
-## `zest/update`
+### `zest/update`
 Update an exsiting ressource, same view as `zest/create`
 
-## `zest/ressource_id`
+### `zest/ressource_id`
 Shows a ressource and the corresponding shared calendar
