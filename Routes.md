@@ -10,8 +10,10 @@
 |`zest/ressource/create`|create|
 |`zest/ressource_id/update`|update|
 |`zest/ressource_id/delete`|delete|
-|`zest/user/create`|new user|
 |`zest/my`|user's ressources|
+|`zest/user/create`|new user|
+|`zest/user_id/update`|new user|
+
 
 ## Details
 ### `zest/login`
@@ -27,15 +29,19 @@ Home page
 Shows a ressource and the corresponding shared calendar
 
 ### `zest/ressource/create`
-Create a new ressource 
+Create a new ressource (authentified user only)
 
 ### `zest/ressource_id/update`
-Update an exsiting ressource, same view as `zest/create`
+Update an exsiting ressource, same view as `zest/create` (ressource owner only)
+
+### `zest/ressource/my`
+Shows the ressources created by the current user (authentified user only)
 
 ### `zest/user/create`
 Route for account creating.
 
-### `zest/ressource/my`
-Shows the ressources created by the current user (authentified user only)
+### `zest/user_id/update`
+Route for updating user profile (authentified user only)
+
 
 
