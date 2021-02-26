@@ -1,5 +1,17 @@
 # Application routes
 
+## Abstract
+|Routes | Action |
+|  ---  |   ---  |
+|`zest/login`|login|
+|`zest/logout`|logout|
+|`zest/home`|home|
+|`zest/ressource_name`|show|
+|`zest/create`|create|
+|`zest/update`|update|
+|`zest/delete`|delete|
+
+
 ## `zest/login`
 Login route, sends to the login page
 
