@@ -3,9 +3,9 @@
 ## Abstract
 |Routes | Action |
 |  ---  |   ---  |
+|`zest/`|home|
 |`zest/login`|login|
 |`zest/logout`|logout|
-|`zest/home`|home|
 |`zest/ressource/id`|show|
 |`zest/ressource/my`|user's ressources|
 |`zest/ressource/create`|create ressource|
@@ -16,14 +16,14 @@
 
 
 ## Details
+### `zest/home`
+Home page
+
 ### `zest/login`
 Login route, sends to the login page
 
 ### `zest/logout`
 Logout route, sends to the home page
-
-### `zest/home`
-Home page
 
 ### `zest/ressource/id`
 Shows a ressource and the corresponding shared calendar
