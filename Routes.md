@@ -16,7 +16,7 @@
 
 
 ## Details
-### `zest/home`
+### `zest/`
 Home page
 
 ### `zest/login`
